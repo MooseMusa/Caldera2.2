@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caldera Suites Nakuru</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+  background: #fafafa;
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 18px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.7rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* HERO SLIDESHOW */
+.slideshow-container {
+  max-width: 100%;
+  position: relative;
+  margin: auto;
+  height: 60vh;
+  overflow: hidden;
+}
+.mySlides {
+  display: none;
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+}
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+@keyframes fade {
+  from {opacity: .4;}
+  to {opacity: 1;}
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 28px;
+  background: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding: 30px 20px;
+}
+.section h2 {
+  margin-bottom: 18px;
+  color: #333;
+}
+
+/* ROOM GRID */
+.rooms {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr 1fr;
+}
+.room-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.room-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+.room-info {
+  padding: 15px;
+}
+
+/* AMENITIES LIST */
+.amenities {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+}
+.amenities-item {
+  background: #fff;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  font-size: 0.96rem;
+}
+
+/* MAP */
+.map-container {
+  width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+/* TESTIMONIALS */
+.testimonial {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  border-left: 4px solid #007BFF;
+  font-size: 0.95rem;
+}
+
+/* ORDER FORM */
+.order-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.order-form input, .order-form select, .order-form textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 22px;
+  font-size: 0.85rem;
+  background: white;
+  margin-top: 18px;
+  color: #444;
+}
+</style>
+</head>
+<body>
+
+<header>Caldera Suites — Nakuru</header>
+
+<!-- HERO SLIDESHOW -->
+<div class="slideshow-container">
+  <img class="mySlides fade" src="https://images.hotels.com/ho1625050144/caldera-suites-nakuru-kenya.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Caldera Suites Exterior"> <!-- exterior image from listing -->
+  <img class="mySlides fade" src="https://images.hotels.com/ho1625050144/caldera-suites-interior.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Caldera Suites Interior"> <!-- interior from listing -->
+  <img class="mySlides fade" src="https://images.hotels.com/ho1625050144/caldera-suites-staircase.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Caldera Suites Hallway"> <!-- hallway from listing -->
+</div>
+
+<!-- BOOKING FORM -->
+<section class="section" id="booking">
+  <h2>Check Room Availability</h2>
+  <div class="order-form">
+    <input type="text" placeholder="Full Name">
+    <input type="date" placeholder="Check‑In Date">
+    <input type="date" placeholder="Check‑Out Date">
+    <select>
+      <option>1 Guest</option>
+      <option>2 Guests</option>
+      <option>3 Guests</option>
+      <option>4 Guests</option>
+    </select>
+    <button class="btn">Send Booking Request</button>
+    <p>* We will contact you via WhatsApp & Email.</p>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="section" id="rooms">
+  <h2>Rooms & Accommodations</h2>
+  <div class="rooms">
+    <div class="room-card">
+      <img src="https://images.hotels.com/ho1625050144/caldera-suites-single-room.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Single Room | Bed sheets"> <!-- single room image from listing -->
+      <div class="room-info">
+        <h3>Single Room</h3>
+        <p>Comfortable single room with rainfall shower & free toiletries.</p>
+      </div>
+    </div>
+    <div class="room-card">
+      <img src="https://images.hotels.com/ho1625050144/caldera-suites-interior.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Room Interior"> <!-- another room/interior from listing -->
+      <div class="room-info">
+        <h3>Double Room</h3>
+        <p>Spacious double setup with modern comfort and free Wi‑Fi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESTAURANT ORDER SECTION -->
+<section class="section" id="restaurant">
+  <h2>Restaurant & Orders</h2>
+  <div class="order-form">
+    <input type="text" placeholder="Full Name">
+    <input type="text" placeholder="Room Number (if staying)">
+    <textarea placeholder="Order Details (breakfast/lunch/dinner)" rows="5"></textarea>
+    <select>
+      <option>Delivery to Room</option>
+      <option>Pick Up at Restaurant</option>
+    </select>
+    <button class="btn">Place Order</button>
+  </div>
+</section>
+
+<!-- BAR SECTION -->
+<section class="section" id="bar">
+  <h2>Bar</h2>
+  <p>Enjoy our selection of cocktails and beverages in a relaxing atmosphere.</p>
+  <img src="https://images.hotels.com/ho1625050144/caldera-suites-interior.jpg?impolicy=fcrop&w=1200&h=800&q=medium" alt="Restaurant/Bar Interior" style="width:100%;border-radius:10px;"> <!-- reuse interior image for bar space -->
+</section>
+
+<!-- AMENITIES -->
+<section class="section" id="amenities">
+  <h2>Amenities</h2>
+  <div class="amenities">
+    <div class="amenities-item">✔ Free Wi‑Fi in public areas</div>
+    <div class="amenities-item">✔ Free self‑parking onsite</div>
+    <div class="amenities-item">✔ Rainfall showers</div>
+    <div class="amenities-item">✔ Laundry & dry cleaning</div>
+    <div class="amenities-item">✔ Luggage storage</div>
+    <div class="amenities-item">✔ Toiletries included</div>
+  </div>
+</section>
+
+<!-- NEARBY ATTRACTIONS -->
+<section class="section" id="nearby">
+  <h2>Nearby Attractions</h2>
+  <ul class="nearby">
+    <li>Lake Nakuru National Park — wildlife & flamingos (~10 min drive) :contentReference[oaicite:1]{index=1}</li>
+    <li>Menengai Crater — scenic volcanic crater (~6 min drive) :contentReference[oaicite:2]{index=2}</li>
+    <li>Hyrax Hill Prehistoric Site (~5 min drive) :contentReference[oaicite:3]{index=3}</li>
+  </ul>
+</section>
+
+<!-- GOOGLE MAP -->
+<section class="section">
+  <h2>Our Location</h2>
+  <div class="map-container">
+    <iframe 
+      src="https://maps.google.com/maps?q=Solai%20Road%2C%20Nakuru%2C%20Kenya&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+      width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="">
+    </iframe>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <h2>Guest Reviews</h2>
+  <div class="testimonial">“Clean and comfortable stay with great location near attractions.”</div>
+  <div class="testimonial">“Peaceful rooms and helpful staff — perfect rest after travel.”</div>
+</section>
+
+<footer>
+  <p>Caldera Suites • Solai Road, Nakuru • Kenya</p>
+  <p>&copy; 2026 Caldera Suites</p>
+</footer>
+
+<script>
+// Slideshow
+let slideIndex = 0;
+carousel();
+function carousel() {
+  let slides = document.getElementsByClassName("mySlides");
+  for (let i=0; i<slides.length; i++){slides[i].style.display="none";}
+  slideIndex++;
+  if (slideIndex>slides.length){slideIndex=1;}
+  slides[slideIndex-1].style.display="block";
+  setTimeout(carousel, 4000);
+}
+</script>
+
+</body>
+  </html>
